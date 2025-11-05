@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Quote State Progress">
+        <div class="stepper-shell">
+            <!-- Connector lines  -->
+            <template for:each={connectors} for:item="conn">
+                <div key={conn.id} class={conn.classStr} style={conn.style}></div>
+            </template>
+
+            <!-- Pills -->
+            <template for:each={visualNodes} for:item="node">
+                <div key={node.value} class={node.circleClass} style={node.style} data-value={node.value}
+                    onclick={handleStepClick}>
+                    <span class="step-content">{node.displayContent}</span>
+                </div>
+            </template>
+        </div>
+
+
+
+        
+    </lightning-card>
+</template>

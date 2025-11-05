@@ -1,0 +1,72 @@
+.node {
+    position: absolute;
+    width: 130px;          /* static */
+    height: 38px;
+    padding: 0 0px;       
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: 3px solid #ccc;
+    background: #fff;
+    color: #888;
+    transition: all .2s;
+    cursor: pointer;
+    z-index: 2;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.node.completed {
+    background: #2E844A;
+    border-color: #2E844A;
+    color: #fff;
+}
+.node.active {
+    background: #0176D3;
+    color: #fff;
+    border-color: #0176D3;
+    font-size: 1.15rem;
+    box-shadow: 0px 2px 6px #e9e3e3;
+}
+.node.allowed {
+    border-color: #0176D3;
+    color: #0176D3;
+    background: #fff;
+}
+.node.pending {
+    opacity: 0.5;
+}
+
+.stepper-shell {
+    position: relative;
+    width: 100%;
+    height: 170px; 
+}
+.connector {
+  position: absolute;
+  height: 4px;
+  background: #ccc;
+  border-radius: 2px;
+  z-index: 0;
+}
+.connector.completed {
+  background: #2E844A;
+}
+.connector.active,
+.connector.allowed {
+  background: #0176D3;
+
+}
+.label {
+    position: absolute;
+    width: 90px;
+    text-align: center;
+    font-weight: 600;
+    color: #666;
+    font-size: 0.80rem;
+    line-height: 1.1rem;
+    pointer-events: none;
+}
