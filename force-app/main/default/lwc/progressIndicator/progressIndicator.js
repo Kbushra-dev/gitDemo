@@ -61,7 +61,7 @@ export default class ProgressIndicator extends LightningElement {
             label: def.label,
             displayContent: def.label,
             circleClass: cls,
-            style: `left:${left}px;top:${top}px;`,
+            styley: `left:${left}px;top:${top}px;`,
             left,
             top
         };
@@ -167,7 +167,7 @@ export default class ProgressIndicator extends LightningElement {
 
             conns.push({
                 id: `${from}->${to}`,
-                style: `
+                styley: `
                     left:${x0}px;
                     top:${y0}px;
                     width:${len}px;
